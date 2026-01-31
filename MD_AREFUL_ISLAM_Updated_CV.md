@@ -1,7 +1,7 @@
 # MD. AREFUL ISLAM
 ## Operation Engineer | System & Infrastructure | AWS Cloud | DevOps | Kubernetes
 
-**Certifications:** RHCSA, RHCE, AWS SAA-03, CKA, MCSA, MCP
+**Certifications:** CKA, AWS SAA, RHCSA, RHCE, MCSA, MCP, Certified DevOps Engineer
 
 ---
 
@@ -11,12 +11,14 @@
 - **Mobile:** +88 01737243447
 - **Email:** islam.arif87@gmail.com
 - **LinkedIn:** [linkedin.com/in/md-areful-islam-75323078](https://www.linkedin.com/in/md-areful-islam-75323078/)
+- **GitHub:** [github.com/arifislam007](https://github.com/arifislam007)
+- **Medium:** [islamarif.medium.com](https://islamarif.medium.com)
 
 ---
 
 ## Professional Summary
 
-Highly skilled IT professional with 9+ years of expertise in system engineering, DevOps practices, and infrastructure management. Strong knowledge of system architecture, cloud platforms (AWS), automation tools, and deployment methodologies. Proven track record of designing, implementing, and optimizing robust systems that enhance operational efficiency and drive business growth. Certified Kubernetes Administrator (CKA) and AWS Solutions Architect with hands-on experience in Docker, Kubernetes, Terraform, and CI/CD pipelines. Committed to delivering reliable and scalable solutions.
+Highly skilled IT professional with 9+ years of expertise in system engineering, DevOps practices, and infrastructure management. Strong knowledge of system architecture, cloud platforms (AWS), automation tools, and deployment methodologies. Proven track record of designing, implementing, and optimizing robust systems that enhance operational efficiency and drive business growth. Certified Kubernetes Administrator (CKA) and AWS Solutions Architect with hands-on experience in Docker, Kubernetes, Terraform, and CI/CD pipelines. Committed to delivering reliable and scalable solutions. Seeking opportunities to contribute my technical skills and leadership abilities to drive innovation and success.
 
 ---
 
@@ -25,25 +27,32 @@ Highly skilled IT professional with 9+ years of expertise in system engineering,
 | Category | Skills |
 |----------|--------|
 | **Cloud Platforms** | AWS (EC2, S3, RDS, VPC, ELB, Auto Scaling, Route 53, CloudWatch, IAM, EKS, ECS) |
-| **DevOps Tools** | Docker, Kubernetes (K8s 1.25+, Helm, kubectl), Ansible, Git/GitHub, Jenkins, Terraform, ArgoCD |
-| **Scripting** | Bash, Python |
-| **Databases** | MySQL Administration |
+| **DevOps Tools** | Docker, Kubernetes (K8s, Helm, kubectl), Ansible, Git/GitHub, Jenkins, Terraform, ArgoCD |
+| **Monitoring** | Zabbix, Grafana, Prometheus |
+| **Databases** | MySQL, PostgreSQL, MongoDB, Redis |
+| **Scripting** | Python, Bash |
+| **Security** | Trivy, SonarQube |
 | **Web Servers** | Nginx, Apache Web Server, Apache Tomcat, HAProxy, IIS |
-| **Operating Systems** | Linux (RHEL, CentOS, Ubuntu), Windows Server (2012/2016/2019) |
-| **Monitoring** | CloudWatch, System Monitoring Tools |
+| **Operating Systems** | Linux (RHEL, CentOS, Ubuntu), Windows Server |
 
 ---
 
 ## Certifications
 
-| Certification | ID/Validation Number | Year |
-|---------------|---------------------|------|
-| AWS Certified Solutions Architect – Associate (SAA-03) | ZBC4S9DJSM4Q1M37 | 2021 |
-| Certified Kubernetes Administrator (CKA) | - | 2023 |
-| Red Hat Certified Engineer (RHCE) | 180-070-195 | 2019 |
-| Red Hat Certified System Administrator (RHCSA) | 180-070-195 | 2019 |
-| MCSA: Windows Server 2012 | - | 2018 |
-| MCP | - | 2018 |
+| Certification | Issuing Organization | Issued |
+|---------------|---------------------|--------|
+| Certified Kubernetes Administrator (CKA) | The Linux Foundation | January 2026 |
+| AWS Certified Solutions Architect – Associate | Amazon Web Services | December 2023 |
+| Certified DevOps Engineer | Page Cloud Academy | August 2023 |
+| RHCE (Red Hat Certified Engineer) | Red Hat | 2019 |
+| RHCSA (Red Hat Certified System Administrator) | Red Hat | 2019 |
+| Big Data Foundations - Level 1 | - | September 2019 |
+| MCSA: Windows Server 2012 | Microsoft | March 2015 |
+| MCP (Microsoft Certified Professional) | Microsoft | December 2014 |
+
+**Credential IDs:**
+- RHCSA/RHCE: 180-070-195
+- AWS SAA: ZBC4S9DJSM4Q1M37
 
 ---
 
@@ -51,34 +60,23 @@ Highly skilled IT professional with 9+ years of expertise in system engineering,
 
 ### Portonics Limited
 **Operation Engineer**  
-*January 2025 – Present (1 year 1 month)*  
+*December 2024 – Present*  
 Dhaka, Bangladesh
 
-- Manage and maintain critical IT infrastructure ensuring 99.9% uptime
-- Implement monitoring solutions and respond to system alerts proactively
-- Collaborate with cross-functional teams to optimize system performance
-- Execute infrastructure deployment and maintenance tasks
-
----
-
-### CDS System & Solution Ltd
-**DevOps Engineer**  
-*January 2023 – December 2024 (2 years)*  
-Dhaka, Bangladesh
-
-- Designed and implemented CI/CD pipelines using Jenkins and GitHub Actions
-- Containerized applications using Docker and orchestrated with Kubernetes
-- Managed AWS infrastructure including EC2, S3, RDS, and VPC configurations
-- Automated infrastructure provisioning using Terraform and Ansible
-- Implemented monitoring and logging solutions for application performance tracking
+- Spearheading infrastructure management and DevOps initiatives to enhance operational efficiency
+- Leading cross-functional teams to implement CI/CD pipelines, automate workflows, and optimize cloud infrastructure
+- Managing and maintaining critical IT infrastructure ensuring high availability
+- Implementing monitoring solutions and responding to system alerts proactively
 
 ---
 
 ### Badsha Group of Industries Ltd
 **Assistant Manager (System and Infrastructure)**  
-*August 2023 – January 2025 (1 year 6 months)*  
+*August 2023 – December 2024*  
 Dhaka, Bangladesh
 
+- Spearheading infrastructure management and DevOps initiatives to enhance operational efficiency
+- Leading cross-functional teams to implement CI/CD pipelines, automate workflows, and optimize cloud infrastructure
 - Planned, deployed, maintained, and monitored enterprise infrastructure
 - Led a team of system engineers and IT support staff
 - Managed vendor relationships and negotiated service contracts
@@ -86,7 +84,7 @@ Dhaka, Bangladesh
 - Ensured business continuity through robust backup and disaster recovery solutions
 
 **Sr. System Engineer**  
-*March 2020 – August 2023 (3 years 6 months)*  
+*March 2020 – August 2023*  
 Dhaka, Bangladesh
 
 - Managed Windows and Linux server infrastructure for the organization
@@ -98,20 +96,29 @@ Dhaka, Bangladesh
 ---
 
 ### Page Cloud Academy
-**DevOps Trainer (Part-time)**  
-*August 2023 – April 2025 (1 year 9 months)*  
+**DevOps Trainer (Part-time/Remote)**  
+*August 2023 – Present*  
 Dhaka, Bangladesh
 
-- Delivered comprehensive DevOps training sessions covering Docker, Kubernetes, CI/CD
-- Mentored students on AWS cloud services and infrastructure as code
-- Developed training materials and hands-on lab exercises
-- Website: [www.pagecloud.cloud](https://www.pagecloud.cloud)
+- Providing comprehensive DevOps training to professionals and students in a remote setting
+- Designing course content that covers cutting-edge technologies and hands-on labs to facilitate practical learning
+- Delivered training on Docker, Kubernetes, CI/CD, AWS cloud services, and Infrastructure as Code
+
+---
+
+### DevOps & System Engineer (Freelancer)
+**Freelance Platforms:** Fiverr, Upwork  
+*Ongoing*
+
+- Delivering top-tier DevOps and system engineering solutions to global clients
+- Expertise in Docker, Kubernetes, CI/CD, and cloud infrastructure management for diverse projects
+- Building automated deployment pipelines and infrastructure solutions for clients worldwide
 
 ---
 
 ### Triangle Services Limited
 **System Engineer (NOC)**  
-*March 2018 – March 2020 (2 years 1 month)*  
+*March 2018 – March 2020*  
 Dhaka, Bangladesh
 
 - Monitored network and system performance using NOC tools
@@ -120,7 +127,7 @@ Dhaka, Bangladesh
 - Collaborated with ISP teams for connectivity issue resolution
 
 **Technical Support Engineer (NOC)**  
-*August 2015 – March 2018 (2 years 8 months)*  
+*August 2015 – March 2018*  
 Dhaka, Bangladesh
 
 - Provided first and second-level technical support to clients
@@ -155,13 +162,19 @@ Dhaka, Bangladesh
 
 ---
 
-## Personal Skills
+## GitHub & Open Source
 
-- Excellent communication skills in both English and Bengali
-- Strong team player with ability to work with multicultural teams
-- Quick learner requiring minimal supervision
-- Outstanding flexibility and adaptability to changes
-- Good analytical and problem-solving capabilities
+- **GitHub Profile:** [github.com/arifislam007](https://github.com/arifislam007)
+- Active contributor to DevOps, Infrastructure Management, and Automation projects
+- Building and maintaining Docker, Kubernetes, and Cloud solutions
+- Engaging with Python, Bash, and various development tools to improve system operations
+
+---
+
+## Languages
+
+- **Bangla:** Native/Mother Tongue
+- **English:** Professional Working Proficiency
 
 ---
 
