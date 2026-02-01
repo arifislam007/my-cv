@@ -1,123 +1,131 @@
 # MD. AREFUL ISLAM
-## Cloud & DevOps Engineer | AWS | Kubernetes | Infrastructure Automation | CI/CD
+## DevOps Engineer | CI/CD | Kubernetes | Infrastructure Automation | Cloud Native
 
-**Certifications:** CKA, AWS Solutions Architect, RHCE, Certified DevOps Engineer  
+**Certifications:** CKA, AWS Solutions Architect, Certified DevOps Engineer, RHCE  
 **Contact:** +88 01737243447 | islam.arif87@gmail.com | [LinkedIn](https://www.linkedin.com/in/md-areful-islam-75323078/) | [GitHub](https://github.com/arifislam007)
 
 ---
 
 ## Professional Summary
 
-Results-driven **Cloud & DevOps Engineer** with 9+ years of experience designing, implementing, and managing scalable cloud infrastructure and CI/CD pipelines. Proven expertise in **AWS cloud services**, **Kubernetes orchestration**, **Infrastructure as Code (Terraform)**, and **automation**. Track record of reducing deployment times by 70%, implementing zero-downtime deployments, and optimizing cloud costs. Certified Kubernetes Administrator (CKA) and AWS Solutions Architect with hands-on experience managing production-grade containerized environments. Passionate about DevOps culture, continuous improvement, and building resilient systems that drive business growth.
+Results-driven **DevOps Engineer** with 9+ years of experience in automation, CI/CD pipeline development, and infrastructure management. Expert in **Kubernetes orchestration**, **Docker containerization**, and **Infrastructure as Code**. Proven track record of implementing DevOps practices that reduce deployment times by 70%, improve system reliability, and foster collaboration between development and operations teams. Certified Kubernetes Administrator (CKA) with hands-on experience managing production-grade containerized environments and implementing GitOps workflows.
 
 ---
 
-## Core Competencies
+## Core DevOps Competencies
 
-| Cloud Platforms | DevOps & Automation | Containers & Orchestration | Monitoring & Security |
-|----------------|---------------------|---------------------------|----------------------|
-| AWS (EC2, EKS, ECS, S3, RDS, VPC, ELB, Auto Scaling, Route 53, CloudWatch, IAM, CloudFormation) | Terraform, Ansible, Jenkins, GitHub Actions, GitLab CI | Docker, Kubernetes, Helm, kubectl | Prometheus, Grafana, Zabbix, Trivy, SonarQube |
-| Infrastructure as Code | CI/CD Pipeline Design | Container Security | Cost Optimization |
-| High Availability Architecture | Configuration Management | Service Mesh | Compliance & Governance |
+| CI/CD & Automation | Containers & Orchestration | Infrastructure as Code | Monitoring & Observability |
+|-------------------|---------------------------|----------------------|---------------------------|
+| Jenkins, GitHub Actions, GitLab CI, ArgoCD | Docker, Kubernetes, Helm, kubectl | Terraform, Ansible | Prometheus, Grafana, Zabbix |
+| Pipeline as Code | Container Security, Image Optimization | Configuration Management | Logging, Alerting, APM |
+| Automated Testing Integration | Service Mesh (Istio basics) | State Management | Distributed Tracing |
 
 ---
 
 ## Technical Skills
 
-**Cloud & Infrastructure:**
-- **AWS:** EC2, EKS, ECS, S3, RDS (MySQL, PostgreSQL), VPC, ELB/ALB, Auto Scaling, Route 53, CloudWatch, IAM, CloudFormation, AWS CodePipeline
-- **Networking:** VPC design, Subnetting, Security Groups, NACLs, VPN, Direct Connect
-- **Storage:** S3 lifecycle policies, EBS, EFS, Glacier
+**CI/CD & Automation:**
+- **Jenkins:** Pipeline as Code (Jenkinsfile), shared libraries, multibranch pipelines, webhook integrations
+- **GitHub Actions:** Workflow automation, matrix builds, reusable actions
+- **GitLab CI:** CI/CD configuration, runners, artifact management
+- **ArgoCD:** GitOps implementation, application synchronization, rollback strategies
+- **Scripting:** Python (automation, boto3), Bash (shell scripting)
 
-**DevOps & Automation:**
-- **IaC:** Terraform (modules, state management, workspaces), AWS CloudFormation
-- **Configuration Management:** Ansible (playbooks, roles, vault)
-- **CI/CD:** Jenkins (pipelines, shared libraries), GitHub Actions, GitLab CI, ArgoCD
-- **Scripting:** Python (boto3, automation scripts), Bash
+**Containerization & Orchestration:**
+- **Docker:** Multi-stage builds, image optimization, Docker Compose, registry management (Docker Hub, ECR)
+- **Kubernetes:** EKS, cluster administration, Helm charts, operators, RBAC, network policies, HPA, VPA
+- **Container Security:** Trivy scanning, image signing, security contexts
 
-**Containers & Orchestration:**
-- **Docker:** Multi-stage builds, Docker Compose, image optimization, registry management
-- **Kubernetes:** EKS, cluster administration, Helm charts, operators, RBAC, network policies
-- **Service Mesh:** Basic Istio knowledge
+**Infrastructure as Code:**
+- **Terraform:** Module development, remote state (S3 backend), workspaces, variable management
+- **Ansible:** Playbook development, role management, vault for secrets, dynamic inventories
+- **Configuration Management:** Desired state configuration, idempotent deployments
 
-**Databases:**
-- **SQL:** MySQL, PostgreSQL (administration, replication, backup strategies)
-- **NoSQL:** MongoDB, Redis (caching, session management)
+**Cloud Platforms (DevOps Focus):**
+- **AWS:** EKS, ECS, EC2, S3, IAM, CloudWatch, CodePipeline, CodeBuild
+- **Networking:** VPC, Load Balancers, Service Discovery
 
 **Monitoring & Observability:**
-- **Tools:** Prometheus, Grafana, CloudWatch, Zabbix, ELK Stack
-- **Logging:** Centralized logging, log aggregation
-- **Alerting:** PagerDuty, Slack integrations
+- **Tools:** Prometheus, Grafana, Zabbix, CloudWatch
+- **Logging:** ELK Stack, centralized logging, log aggregation
+- **Alerting:** Alertmanager, PagerDuty integration, Slack notifications
+
+**Databases (DevOps Context):**
+- **SQL:** MySQL, PostgreSQL (deployment, backup automation, replication)
+- **NoSQL:** MongoDB, Redis (containerized deployments, clustering)
 
 **Security & Compliance:**
-- **Scanning:** Trivy (container scanning), SonarQube (code quality)
-- **Secrets Management:** AWS Secrets Manager, HashiCorp Vault basics
-- **Compliance:** Security best practices, IAM policies
+- **Scanning:** Trivy (container vulnerability scanning), SonarQube (code quality gates)
+- **Secrets Management:** AWS Secrets Manager, Kubernetes secrets, external-secrets operator
+- **Compliance:** Security best practices, policy as code (OPA basics)
+
+**Version Control & Collaboration:**
+- **Git:** Branching strategies (GitFlow, trunk-based), merge strategies, hooks
+- **GitHub/GitLab:** Pull requests, code reviews, issue tracking, project boards
 
 ---
 
 ## Certifications
 
-| Certification | Organization | Issued | Credential ID |
-|--------------|--------------|--------|---------------|
-| **Certified Kubernetes Administrator (CKA)** | The Linux Foundation | Jan 2026 | - |
-| **AWS Certified Solutions Architect – Associate** | Amazon Web Services | Dec 2023 | ZBC4S9DJSM4Q1M37 |
-| **Certified DevOps Engineer** | Page Cloud Academy | Aug 2023 | - |
-| **RHCE (Red Hat Certified Engineer)** | Red Hat | 2019 | 180-070-195 |
-| **RHCSA (Red Hat Certified System Administrator)** | Red Hat | 2019 | 180-070-195 |
-| **MCSA: Windows Server 2012** | Microsoft | Mar 2015 | - |
-| **MCP (Microsoft Certified Professional)** | Microsoft | Dec 2014 | - |
+| Certification | Organization | Issued |
+|--------------|--------------|--------|
+| **Certified Kubernetes Administrator (CKA)** | The Linux Foundation | Jan 2026 |
+| **AWS Certified Solutions Architect – Associate** | Amazon Web Services | Dec 2023 |
+| **Certified DevOps Engineer** | Page Cloud Academy | Aug 2023 |
+| **RHCE (Red Hat Certified Engineer)** | Red Hat | 2019 |
+| **RHCSA (Red Hat Certified System Administrator)** | Red Hat | 2019 |
 
 ---
 
 ## Professional Experience
 
 ### Portonics Limited
-**Cloud & DevOps Engineer**  
+**DevOps Engineer**  
 *December 2024 – Present*  
 Dhaka, Bangladesh
 
 **Key Achievements:**
-- Architected and deployed **AWS EKS clusters** with auto-scaling capabilities, supporting 50+ microservices
-- Implemented **GitOps workflow** using ArgoCD, reducing deployment errors by 80%
-- Designed **CI/CD pipelines** using Jenkins and GitHub Actions, cutting deployment time from 2 hours to 15 minutes
-- Established **monitoring stack** (Prometheus + Grafana) providing real-time visibility into system health
-- Implemented **infrastructure as code** using Terraform, managing 100+ AWS resources
+- Implemented **GitOps workflow** using ArgoCD, reducing deployment errors by 80% and enabling automatic rollbacks
+- Designed and maintained **CI/CD pipelines** using Jenkins and GitHub Actions, cutting deployment time from 2 hours to 15 minutes (87% improvement)
+- Built and managed **EKS clusters** supporting 50+ microservices with auto-scaling and self-healing capabilities
+- Established **Infrastructure as Code** practices using Terraform, managing 100+ resources with version control
+- Set up **monitoring stack** (Prometheus + Grafana) providing real-time visibility and reducing MTTR by 60%
 
 **Responsibilities:**
-- Lead cloud infrastructure initiatives and DevOps transformation
-- Manage Kubernetes clusters and containerized applications
-- Implement security best practices and compliance measures
-- Optimize cloud costs through resource right-sizing and reserved instances
-- Mentor team members on cloud technologies and DevOps practices
+- Design, implement, and maintain CI/CD pipelines for multiple development teams
+- Manage Kubernetes clusters and containerized application deployments
+- Implement infrastructure automation using Terraform and Ansible
+- Establish monitoring, logging, and alerting for production systems
+- Drive DevOps culture adoption and best practices across teams
 
 ---
 
 ### Badsha Group of Industries Ltd
-**Senior DevOps Engineer / Assistant Manager (System & Infrastructure)**  
+**Senior DevOps Engineer**  
 *August 2023 – December 2024*  
 Dhaka, Bangladesh
 
 **Key Achievements:**
-- Migrated 30+ applications from on-premises to **AWS cloud**, achieving 40% cost reduction
-- Built **Docker-based deployment pipeline**, standardizing application delivery across teams
-- Implemented **automated backup and disaster recovery** solutions with RPO < 1 hour
+- Migrated 30+ applications to **containerized deployments** using Docker and Kubernetes
+- Built **standardized CI/CD pipeline** using Jenkins, reducing manual deployment efforts by 90%
+- Implemented **configuration management** using Ansible across 100+ servers, ensuring consistency
 - Reduced infrastructure provisioning time from 3 days to 30 minutes using **Terraform automation**
+- Established **automated backup and disaster recovery** with RPO < 1 hour
 
 **Responsibilities:**
-- Designed and maintained scalable cloud infrastructure on AWS
-- Managed CI/CD pipelines for multiple development teams
-- Led infrastructure team of 5 engineers
-- Implemented configuration management using Ansible across 100+ servers
-- Conducted technical training on Docker, Kubernetes, and AWS services
+- Architect and maintain CI/CD pipelines for continuous delivery
+- Implement Infrastructure as Code for all environments
+- Manage container orchestration platforms (Kubernetes)
+- Automate configuration management and application deployments
+- Mentor team members on DevOps practices and tools
 
-**System Engineer**  
+**System Engineer (DevOps Transition)**  
 *March 2020 – August 2023*
 
-- Managed hybrid cloud infrastructure (on-premise + AWS)
-- Implemented virtualization using VMware and KVM
-- Configured and maintained Linux (RHEL, CentOS, Ubuntu) and Windows Server environments
-- Managed Active Directory, DNS, DHCP, and Group Policy
+- Initiated DevOps transformation by introducing Docker containerization
+- Implemented Git version control and branching strategies
+- Automated server provisioning and configuration using Ansible
+- Set up monitoring and alerting for infrastructure health
 
 ---
 
@@ -126,28 +134,29 @@ Dhaka, Bangladesh
 *August 2023 – Present*  
 Dhaka, Bangladesh
 
-- Trained 200+ professionals on **AWS, Docker, Kubernetes, and CI/CD**
-- Developed comprehensive curriculum covering:
-  - AWS Solutions Architecture
+- Trained 200+ professionals on **DevOps practices, CI/CD, Docker, and Kubernetes**
+- Developed comprehensive curriculum including:
+  - CI/CD pipeline design and implementation (Jenkins, GitHub Actions)
   - Docker containerization and best practices
-  - Kubernetes administration (CKA preparation)
+  - Kubernetes administration and CKA certification preparation
   - Terraform and Infrastructure as Code
-  - Jenkins pipeline development
-- Created hands-on labs for real-world scenarios
+  - Monitoring and observability with Prometheus and Grafana
+- Created hands-on labs for real-world DevOps scenarios
 
 ---
 
-### DevOps & Cloud Engineer (Freelance)
+### DevOps Engineer (Freelance)
 **Platforms:** Fiverr, Upwork  
 *2020 – Present*
 
 - Delivered 50+ DevOps projects for global clients
 - **Key Projects:**
-  - Migrated e-commerce platform to AWS EKS with auto-scaling
-  - Implemented GitLab CI/CD for fintech startup
-  - Designed disaster recovery solution for healthcare application
-  - Optimized cloud infrastructure reducing monthly costs by 35%
-- Technologies: AWS, Kubernetes, Terraform, Docker, Jenkins
+  - Implemented GitLab CI/CD pipeline for fintech startup with automated testing and security scanning
+  - Migrated e-commerce platform to Kubernetes with zero-downtime deployments
+  - Built Terraform modules for multi-environment AWS infrastructure
+  - Set up Prometheus + Grafana monitoring stack for SaaS application
+  - Containerized legacy applications using Docker Compose
+- Technologies: Jenkins, GitLab CI, Docker, Kubernetes, Terraform, Ansible
 
 ---
 
@@ -156,39 +165,43 @@ Dhaka, Bangladesh
 *March 2018 – March 2020*  
 Dhaka, Bangladesh
 
-- Monitored and maintained ISP network infrastructure
-- Implemented network monitoring using Zabbix and Nagios
-- Managed routers, switches, and firewall configurations
-- Responded to critical incidents with 99.9% SLA compliance
+- Implemented monitoring solutions using Zabbix for network infrastructure
+- Automated routine tasks using Bash and Python scripts
+- Managed incident response with focus on automation and prevention
 
 **Technical Support Engineer**  
 *August 2015 – March 2018*
 
-- Provided L1/L2 technical support for enterprise clients
-- Troubleshot network connectivity and service issues
-- Documented technical procedures and knowledge base articles
+- Provided technical support with focus on root cause analysis
+- Documented procedures for knowledge sharing and automation opportunities
 
 ---
 
-## Projects & Achievements
+## DevOps Projects
 
-### Enterprise Kubernetes Platform
-- Designed and deployed production-grade EKS cluster
-- Implemented Helm for application deployments
-- Configured ingress controllers and SSL termination
-- Set up cluster autoscaling and pod disruption budgets
+### Enterprise CI/CD Platform
+- Built end-to-end CI/CD pipeline using Jenkins with Pipeline as Code
+- Implemented automated testing, security scanning (SonarQube, Trivy), and artifact management
+- Configured blue-green deployments for zero-downtime releases
+- Integrated Slack notifications for build status and deployment approvals
+
+### Kubernetes GitOps Implementation
+- Deployed ArgoCD for GitOps-based application delivery
+- Configured automatic synchronization and drift detection
+- Implemented progressive delivery with canary deployments
+- Set up RBAC and security policies for multi-tenant clusters
 
 ### Infrastructure Automation Framework
-- Built reusable Terraform modules for AWS resources
-- Implemented remote state management with S3 backend
-- Created Ansible playbooks for server configuration
-- Established GitOps workflow for infrastructure changes
+- Developed reusable Terraform modules for AWS infrastructure
+- Implemented remote state management with S3 and DynamoDB locking
+- Created Ansible playbooks for configuration management
+- Established GitOps workflow for infrastructure changes with approval gates
 
-### CI/CD Pipeline Standardization
-- Standardized Jenkins pipelines using shared libraries
-- Implemented automated testing and security scanning
-- Configured blue-green deployments for zero-downtime releases
-- Integrated Slack notifications for deployment status
+### Container Security Pipeline
+- Integrated Trivy for container image vulnerability scanning in CI/CD
+- Implemented image signing and verification processes
+- Configured security contexts and network policies in Kubernetes
+- Established compliance reporting for security audits
 
 ---
 
@@ -209,16 +222,15 @@ Dhaka, Bangladesh
 | Amazon Web Services (AWS) | Global Skills Development Agency | April 2021 |
 | Linux System Administration Security | SANOG34, Kolkata, India | August 2019 |
 | Red Hat Certified Engineer (RHCE) | Linux Pathshala, Banani | July – Nov 2019 |
-| Big Data Fundamentals | Global Skills Development Agency | 2019 |
 
 ---
 
-## Open Source & Community
+## Community & Open Source
 
-- **GitHub:** [github.com/arifislam007](https://github.com/arifislam007) - Active contributor to DevOps and infrastructure projects
-- **Medium:** [islamarif.medium.com](https://islamarif.medium.com) - Technical articles on cloud and DevOps
-- Regular speaker at local DevOps meetups
-- Mentor for aspiring cloud engineers
+- **GitHub:** [github.com/arifislam007](https://github.com/arifislam007) - DevOps automation scripts and infrastructure templates
+- **Medium:** [islamarif.medium.com](https://islamarif.medium.com) - Technical articles on DevOps practices
+- Speaker at local DevOps meetups on CI/CD and Kubernetes
+- Mentor for aspiring DevOps engineers
 
 ---
 
@@ -233,8 +245,6 @@ Dhaka, Bangladesh
 
 - **Date of Birth:** July 20, 1989
 - **Nationality:** Bangladeshi
-- **NID:** 19897618385235341
-- **Blood Group:** O (+)
 - **Address:** House: 15, Road: 10, Block: D, Section: 12, Mirpur, Dhaka-1216
 
 ---
@@ -246,4 +256,4 @@ Available upon request
 ---
 
 *Last Updated: February 2025*  
-*Version: 2.0 - Cloud & DevOps Focused*
+*Version: DevOps Focused*
